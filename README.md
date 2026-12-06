@@ -320,3 +320,7 @@ Cyber Sentinel, bireysel dehanın kolektif güçle birleştiği yerdir. Katkıda
 </div>
 
 ---
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
