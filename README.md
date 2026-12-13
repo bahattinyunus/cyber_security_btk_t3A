@@ -325,6 +325,8 @@ Cyber Sentinel, bireysel dehanın kolektif güçle birleştiği yerdir. Katkıda
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-<sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · Tasarım &amp; Mühendislik · <a href="#readme">↑ Başa Dön</a></sub>
+<img src="./assets/arat-dynamics-footer.svg" width="100%" alt="cyber_security_btk_t3A — Arat Dynamics" />
+<br/>
+<sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · <a href="#readme">↑ Başa Dön</a></sub>
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->
